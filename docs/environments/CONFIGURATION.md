@@ -4,7 +4,7 @@ Every environment variable the app reads, with dev and prod values (secrets left
 
 ---
 
-`.env` lives in the project root on each server and is never synced or committed. Values are read at process start: after a change run `pm2 reload santa --update-env && pm2 reload santa-worker --update-env` (or redeploy).
+`.env` lives in the project root on each server and is never synced or committed. `.env.example` (committed) lists every variable with no secrets; keep it in step when adding a variable. Values are read at process start: after a change run `pm2 reload santa --update-env && pm2 reload santa-worker --update-env` (or redeploy).
 
 ## App and hosts
 
