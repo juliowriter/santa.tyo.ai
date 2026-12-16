@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "title": "Um vídeo do Papai Noel só para o seu filho",
+  "desc": "O Papai Noel diz o nome da criança num vídeo para ver na TV. Ouça grátis antes de comprar."
+ },
+ "hero": {
+  "kicker": "Direto do Polo Norte",
+  "title": "O Papai Noel diz <gold>o nome da criança</gold>.",
+  "sub": "Um vídeo carinhoso de um minuto, feito só para ela. Ouça o Papai Noel dizer o nome grátis — antes de comprar.",
+  "cta": "Fazer meu vídeo",
+  "price": "{price} por criança · {extra} cada criança a mais"
+ },
+ "steps": {
+  "santa": "Papai Noel",
+  "name": "Nome",
+  "deed": "Conquista",
+  "send": "Enviar"
+ },
+ "santa": {
+  "title": "Quem vai falar com {name}?",
+  "white": "Papai Noel",
+  "black": "Papai Noel",
+  "latino": "Papai Noel",
+  "asian": "Papai Noel",
+  "pick": "Escolher",
+  "titleNoName": "Escolha o seu Papai Noel"
+ },
+ "name": {
+  "title": "Para quem é o vídeo?",
+  "label": "Primeiro nome da criança",
+  "placeholder": "ex.: Sofia",
+  "boy": "Menino",
+  "girl": "Menina",
+  "genderHint": "Para o Papai Noel falar do jeito certo",
+  "sayIt": "Como se fala? (opcional)",
+  "sayItHint": "Escreva como se pronuncia, ex.: \"Ta-ÍS\"",
+  "hear": "Ouvir o Papai Noel",
+  "hearing": "O Papai Noel está aquecendo a voz…",
+  "again": "Ouvir de novo",
+  "wrong": "Ficou estranho? Escreva como se fala acima e toque de novo.",
+  "ok": "Ficou perfeito"
+ },
+ "deed": {
+  "title": "Do que o Papai Noel se orgulhou este ano?",
+  "sub": "Ele vai falar disso no vídeo."
+ },
+ "kids": {
+  "add": "Adicionar outra criança ({extra})",
+  "remove": "Remover",
+  "edit": "Editar",
+  "kid": "Criança {n}",
+  "video": "Um vídeo para cada criança"
+ },
+ "send": {
+  "title": "Para onde enviamos?",
+  "email": "Seu e-mail",
+  "emailHint": "O vídeo chega aqui em poucos minutos.",
+  "gift": "É um presente para outra família",
+  "giftTo": "E-mail deles",
+  "giftFrom": "De (seu nome)",
+  "giftFromPh": "ex.: Vovó Maria",
+  "note": "Um recadinho (opcional)",
+  "notePh": "Feliz Natal! Amamos vocês.",
+  "total": "Total",
+  "pay": "Pagar {total} com segurança",
+  "secure": "Pagamento seguro pela Stripe. Cartão e PIX.",
+  "promise": "Vídeo em minutos · Veja na TV · Baixe o MP4"
+ },
+ "errors": {
+  "shape": "Use só letras (até 30).",
+  "profanity": "O Papai Noel não pode dizer isso. Digite um primeiro nome.",
+  "not_a_name": "Isso não parece um primeiro nome. Tente de novo.",
+  "limited": "O Papai Noel precisa descansar um pouquinho. Tente mais tarde.",
+  "busy": "A oficina está muito cheia. Tente de novo em alguns minutos.",
+  "error": "Algo deu errado. Tente de novo.",
+  "bad_request": "Confira o formulário.",
+  "payment_unavailable": "O pagamento está indisponível agora. Tente em um minuto.",
+  "needPreview": "Toque no play para ouvir o Papai Noel dizer o nome primeiro.",
+  "email": "Digite um e-mail válido.",
+  "price_changed": "Os preços foram atualizados para o seu país — confira o total."
+ },
+ "order": {
+  "title": "O Papai Noel está gravando…",
+  "sub": "Leva uns 2–5 minutos. Pode esperar aqui — ou fechar a página: enviamos o link por e-mail.",
+  "paid": "Pagamento recebido — obrigado!",
+  "pending": "Confirmando seu pagamento…",
+  "expired": "Este pagamento expirou. Nada foi cobrado.",
+  "again": "Começar de novo",
+  "ready": "Pronto!",
+  "watch": "Assistir ao vídeo de {name}",
+  "making": "Gravando o vídeo de {name}",
+  "bookmark": "Guarde esta página — é o seu link para os vídeos."
+ },
+ "video": {
+  "for": "Uma mensagem do Papai Noel para",
+  "tv": "Ver na TV",
+  "tv1": "iPhone: toque no ícone de AirPlay do player e escolha sua TV.",
+  "tv2": "Android: toque no ícone de transmitir do player e escolha sua TV.",
+  "tv3": "Ou baixe o vídeo e toque num pen drive.",
+  "download": "Baixar MP4",
+  "share": "Enviar no WhatsApp",
+  "copy": "Copiar link",
+  "copied": "Copiado!",
+  "reaction": "Filme a reação! É a melhor parte.",
+  "another": "Mandar o Papai Noel para outra criança",
+  "gift": "Abram juntos na noite de Natal",
+  "report": "Algum problema com o vídeo?",
+  "reportPh": "Conte o que houve e a gente corrige.",
+  "reportSend": "Enviar",
+  "reportThanks": "Obrigado — vamos corrigir e te avisar por e-mail.",
+  "keep": "Disponível até 31 de janeiro. Baixe para guardar para sempre."
+ },
+ "footer": {
+  "privacy": "Privacidade",
+  "terms": "Termos",
+  "made": "Feito com carinho no Polo Norte",
+  "by": "por"
+ },
+ "sample": {
+  "title": "Veja um vídeo completo de exemplo",
+  "made": "feito para {name}",
+  "watch": "Ver o exemplo"
+ },
+ "progress": {
+  "s0": "Pagamento recebido",
+  "s1": "O Papai Noel está aquecendo a voz",
+  "s2": "O Papai Noel está dizendo o nome de {name}",
+  "s3": "Os duendes estão escrevendo {name} na Lista dos Bonzinhos",
+  "s4": "Embrulhando o vídeo com um laço 🎀",
+  "hint": "Leva de 1 a 3 minutos · também enviamos o link por e-mail",
+  "done": "O vídeo de {name} está pronto!",
+  "fun": [
+   "O Rudolph está polindo a lente da câmera…",
+   "Os duendes estão trazendo chocolate quente…",
+   "A Mamãe Noel está penteando a barba do Papai Noel…",
+   "Um duende está procurando a caneta dourada…",
+   "As renas estão fazendo silêncio…",
+   "O Papai Noel está treinando o melhor sorriso…",
+   "As luzes da oficina estão sendo acesas…",
+   "Um duende está conferindo a lista duas vezes…"
+  ]
+ },
+ "share": {
+  "title": "Uma mensagem do Papai Noel para {name}",
+  "desc": "O Papai Noel gravou uma mensagem especial para {name}. Toque para assistir!",
+  "text": "Uma mensagem do Papai Noel para {name}!",
+  "site": "Papai Noel"
+ }
+}

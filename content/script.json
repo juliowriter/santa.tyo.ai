@@ -1,0 +1,126 @@
+{
+  "_doc": "Master script. <#0.4#> = pause in seconds (MiniMax). {NAME} = child's name. Keys ending in _m/_f are gendered variants (PT/ES only; EN uses the unsuffixed line). 'shot' = medium (talking, wide-ish) or close (talking close-up). Consecutive lines with the same shot must be merged into one take (no same-angle jump cuts).",
+  "voice": {
+    "model": "minimax/speech-2.6-hd",
+    "voice_id": "English_Deep-VoicedGentleman",
+    "emotion": "happy",
+    "language_boost": { "en": "English", "pt": "Portuguese", "es": "Spanish" }
+  },
+  "santas": ["white", "black", "latino", "asian"],
+  "base": {
+    "s1_intro": {
+      "shot": "medium",
+      "en": "Ho ho ho! Well, hello there! <#0.4#> Come a little closer... <#0.3#> I've been hoping to talk to you.",
+      "pt": "Ho ho ho! Olá! <#0.4#> Chega mais pertinho... <#0.3#> eu estava esperando para falar com você.",
+      "es": "¡Jo, jo, jo! ¡Hola! <#0.4#> Acércate un poquito... <#0.3#> te estaba esperando para hablar contigo."
+    },
+    "s3_book": {
+      "shot": "medium",
+      "en": "Every year, my elves keep a very special book. <#0.4#> Let me see... <#0.3#> where is it... <#0.3#> ah, here it is!",
+      "pt": "Todo ano, os meus duendes cuidam de um livro muito especial. <#0.4#> Deixa eu ver... <#0.3#> onde está... <#0.3#> ah, achei!",
+      "es": "Cada año, mis duendes cuidan un libro muy especial. <#0.4#> A ver... <#0.3#> ¿dónde está?... <#0.3#> ¡ah, aquí está!"
+    },
+    "s4_book_vo": {
+      "shot": "book",
+      "en": "Mmm-hmm... <#0.5#> there you are.",
+      "pt": "Hum-hum... <#0.5#> olha você aqui.",
+      "es": "Mmm... <#0.5#> aquí estás."
+    },
+    "s67_proud_sleigh": {
+      "shot": "medium",
+      "en": "The elves and I are very proud of you. <#0.3#> Being kind and brave is what the Nice List is all about. <#0.7#> And Christmas Eve is almost here... my sleigh is nearly ready. <#0.3#> I will be passing by your house!",
+      "pt": "Os duendes e eu estamos muito orgulhosos de você. <#0.3#> Ser gentil e ter coragem: é disso que a Lista das Crianças Boazinhas é feita. <#0.7#> E o Natal está chegando... o meu trenó já está quase pronto. <#0.3#> Eu vou passar aí na sua casa!",
+      "es": "Los duendes y yo estamos muy orgullosos de ti. <#0.3#> Ser amable y valiente: de eso se trata la Lista de los Niños Buenos. <#0.7#> Y la Nochebuena ya casi llega... mi trineo está casi listo. <#0.3#> ¡Voy a pasar por tu casa!"
+    },
+    "s9_hoho": {
+      "shot": "medium",
+      "prompt": "Santa Claus laughs heartily 'Ho ho ho', his belly shaking, leans back in his armchair with joy and smiles warmly at the camera. His hands stay down, out of frame. No hands visible.",
+      "en": "Ho ho ho!",
+      "pt": "Ho ho ho!",
+      "es": "¡Ho, ho, ho!"
+    }
+  },
+  "name_clip": {
+    "_doc": "Per order, one take on the close-up, split at the long pause into clip A (after s1) and clip B (before s9).",
+    "shot": "close",
+    "en": "{NAME}! <#0.3#> Yes, you, {NAME}! <#1.2#> Merry Christmas, {NAME}!",
+    "pt": "{NAME}! <#0.3#> Isso mesmo, você, {NAME}! <#1.2#> Feliz Natal, {NAME}!",
+    "es": "¡{NAME}! <#0.3#> ¡Sí, tú, {NAME}! <#1.2#> ¡Feliz Navidad, {NAME}!"
+  },
+  "achievements": {
+    "_doc": "Close-up, pre-rendered per Santa x language (x gender where suffixed). 'wonderful' is the default.",
+    "wonderful": {
+      "label": { "en": "Just being wonderful", "pt": "Simplesmente ser maravilhoso(a)", "es": "Simplemente ser maravilloso(a)" },
+      "en": "I heard you've been absolutely wonderful this year.",
+      "pt_m": "Fiquei sabendo que você foi um menino maravilhoso este ano.",
+      "pt_f": "Fiquei sabendo que você foi uma menina maravilhosa este ano.",
+      "es_m": "Me contaron que has sido un niño maravilloso este año.",
+      "es_f": "Me contaron que has sido una niña maravillosa este año."
+    },
+    "helper": {
+      "label": { "en": "Great helper at home", "pt": "Ajuda muito em casa", "es": "Ayuda mucho en casa" },
+      "en": "I heard you've been a great helper at home.",
+      "pt": "Soube que você tem ajudado muito em casa.",
+      "es": "Me contaron que has ayudado mucho en casa."
+    },
+    "kind_friend": {
+      "label": { "en": "Kind to friends, shares toys", "pt": "Gentil com os amigos", "es": "Amable con sus amigos" },
+      "en": "I heard you're kind to your friends, and you share your toys.",
+      "pt": "Soube que você é gentil com os amigos e divide os brinquedos.",
+      "es": "Me contaron que eres amable con tus amigos y compartes tus juguetes."
+    },
+    "brave_doctor": {
+      "label": { "en": "Brave at the doctor", "pt": "Corajoso(a) no médico", "es": "Valiente con el doctor" },
+      "en": "I heard you were very brave at the doctor this year.",
+      "pt_m": "Fiquei sabendo que você foi muito corajoso no médico este ano.",
+      "pt_f": "Fiquei sabendo que você foi muito corajosa no médico este ano.",
+      "es": "Me contaron que fuiste muy valiente con el doctor este año."
+    },
+    "new_school": {
+      "label": { "en": "Started a new school", "pt": "Começou numa escola nova", "es": "Empezó en una escuela nueva" },
+      "en": "I heard you started at a new school this year, and you did great.",
+      "pt": "Soube que você começou numa escola nova este ano, e se saiu muito bem.",
+      "es": "Me contaron que empezaste en una escuela nueva este año, y te fue muy bien."
+    },
+    "new_baby": {
+      "label": { "en": "New baby at home", "pt": "Chegou um bebê em casa", "es": "Llegó un bebé a casa" },
+      "en": "I heard there's a new baby at home, and you've been a wonderful helper.",
+      "pt": "Soube que chegou um bebê aí na sua casa, e que você tem ajudado muito.",
+      "es": "Me contaron que llegó un bebé a tu casa, y que has sido un gran ayudante."
+    },
+    "moved_home": {
+      "label": { "en": "Moved to a new home", "pt": "Mudou de casa", "es": "Se mudó de casa" },
+      "en": "I heard you moved to a new home. <#0.3#> Don't worry, I already have your new address!",
+      "pt_m": "Soube que você mudou de casa. <#0.3#> Pode ficar tranquilo: eu já tenho o seu novo endereço!",
+      "pt_f": "Soube que você mudou de casa. <#0.3#> Pode ficar tranquila: eu já tenho o seu novo endereço!",
+      "es_m": "Me contaron que te mudaste de casa. <#0.3#> ¡Tranquilo, ya tengo tu nueva dirección!",
+      "es_f": "Me contaron que te mudaste de casa. <#0.3#> ¡Tranquila, ya tengo tu nueva dirección!"
+    },
+    "new_country": {
+      "label": { "en": "Moved to a new country", "pt": "Mudou de país", "es": "Se mudó de país" },
+      "en": "I heard you moved to a new country this year. <#0.3#> I deliver all over the world, so I'll find you!",
+      "pt": "Soube que você veio morar num país novo este ano. <#0.3#> Eu entrego presentes no mundo inteiro, então vou te achar!",
+      "es": "Me contaron que te mudaste a un país nuevo este año. <#0.3#> Yo entrego regalos en todo el mundo, ¡así que te voy a encontrar!"
+    },
+    "swim": {
+      "label": { "en": "Learned to swim", "pt": "Aprendeu a nadar", "es": "Aprendió a nadar" },
+      "en": "I saw you learned to swim this year. <#0.2#> Splish splash!",
+      "pt": "Vi que você aprendeu a nadar este ano. <#0.2#> Que orgulho!",
+      "es": "Vi que aprendiste a nadar este año. <#0.2#> ¡Qué orgullo!"
+    },
+    "bike": {
+      "label": { "en": "Learned to ride a bike", "pt": "Aprendeu a andar de bicicleta", "es": "Aprendió a andar en bici" },
+      "en": "I hear you learned to ride a bike. <#0.2#> Even my reindeer were impressed!",
+      "pt": "Soube que você aprendeu a andar de bicicleta. <#0.2#> Até as minhas renas ficaram impressionadas!",
+      "es": "Me contaron que aprendiste a andar en bicicleta. <#0.2#> ¡Hasta mis renos quedaron impresionados!"
+    },
+    "reading": {
+      "label": { "en": "Reading all by themselves", "pt": "Já lê sozinho(a)", "es": "Ya lee solito(a)" },
+      "en": "I heard you're reading all by yourself now.",
+      "pt_m": "Soube que agora você já lê sozinho.",
+      "pt_f": "Soube que agora você já lê sozinha.",
+      "es_m": "Me contaron que ya lees solito.",
+      "es_f": "Me contaron que ya lees solita."
+    }
+  }
+}

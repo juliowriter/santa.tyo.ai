@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "title": "Un video de Santa solo para tu hijo",
+  "desc": "Santa dice el nombre de tu hijo en un video para ver en la TV. Escúchalo gratis antes de comprar."
+ },
+ "hero": {
+  "kicker": "Directo del Polo Norte",
+  "title": "Santa dice <gold>el nombre de tu hijo</gold>.",
+  "sub": "Un video cálido de un minuto, hecho solo para ellos. Escucha a Santa decir el nombre gratis — antes de comprar.",
+  "cta": "Hacer mi video",
+  "price": "{price} por niño · {extra} cada niño adicional"
+ },
+ "steps": {
+  "santa": "Santa",
+  "name": "Nombre",
+  "deed": "Logro",
+  "send": "Enviar"
+ },
+ "santa": {
+  "title": "¿Quién le hablará a {name}?",
+  "white": "Santa",
+  "black": "Santa",
+  "latino": "Santa",
+  "asian": "Santa",
+  "pick": "Elegir",
+  "titleNoName": "Elige a tu Santa"
+ },
+ "name": {
+  "title": "¿Para quién es el video?",
+  "label": "Primer nombre del niño o niña",
+  "placeholder": "ej.: Sofía",
+  "boy": "Niño",
+  "girl": "Niña",
+  "genderHint": "Para que Santa lo diga bien",
+  "sayIt": "¿Cómo se pronuncia? (opcional)",
+  "sayItHint": "Escríbelo como suena, ej.: \"Yo-SÚ-a\"",
+  "hear": "Escuchar a Santa",
+  "hearing": "Santa está calentando la voz…",
+  "again": "Escuchar otra vez",
+  "wrong": "¿Suena raro? Escríbelo como suena arriba y vuelve a tocar.",
+  "ok": "Suena perfecto"
+ },
+ "deed": {
+  "title": "¿De qué se sintió orgulloso Santa este año?",
+  "sub": "Santa lo mencionará en el video."
+ },
+ "kids": {
+  "add": "Agregar otro niño ({extra})",
+  "remove": "Quitar",
+  "edit": "Editar",
+  "kid": "Niño {n}",
+  "video": "Un video para cada niño"
+ },
+ "send": {
+  "title": "¿A dónde lo enviamos?",
+  "email": "Tu correo",
+  "emailHint": "El video llega aquí en pocos minutos.",
+  "gift": "Es un regalo para otra familia",
+  "giftTo": "Su correo",
+  "giftFrom": "De (tu nombre)",
+  "giftFromPh": "ej.: Abuela María",
+  "note": "Una nota corta (opcional)",
+  "notePh": "¡Feliz Navidad! Los queremos.",
+  "total": "Total",
+  "pay": "Pagar {total} de forma segura",
+  "secure": "Pago seguro con Stripe. Apple Pay y Google Pay.",
+  "promise": "Video en minutos · Míralo en la TV · Descarga el MP4"
+ },
+ "errors": {
+  "shape": "Usa solo letras (hasta 30).",
+  "profanity": "Santa no puede decir eso. Escribe un primer nombre.",
+  "not_a_name": "Eso no parece un nombre. Inténtalo de nuevo.",
+  "limited": "Santa necesita descansar un poquito. Inténtalo más tarde.",
+  "busy": "El taller está muy ocupado. Inténtalo en unos minutos.",
+  "error": "Algo salió mal. Inténtalo de nuevo.",
+  "bad_request": "Revisa el formulario.",
+  "payment_unavailable": "El pago no está disponible ahora. Inténtalo en un minuto.",
+  "needPreview": "Toca play para escuchar a Santa decir el nombre primero.",
+  "email": "Escribe un correo válido.",
+  "price_changed": "Los precios se actualizaron para tu país — revisa el total."
+ },
+ "order": {
+  "title": "Santa está grabando…",
+  "sub": "Tarda unos 2–5 minutos. Puedes esperar aquí — o cerrar la página: te enviamos el enlace por correo.",
+  "paid": "¡Pago recibido, gracias!",
+  "pending": "Confirmando tu pago…",
+  "expired": "Este pago expiró. No se hizo ningún cargo.",
+  "again": "Empezar de nuevo",
+  "ready": "¡Listo!",
+  "watch": "Ver el video de {name}",
+  "making": "Grabando el video de {name}",
+  "bookmark": "Guarda esta página — es tu enlace a los videos."
+ },
+ "video": {
+  "for": "Un mensaje de Santa para",
+  "tv": "Ver en la TV",
+  "tv1": "iPhone: toca el ícono de AirPlay del reproductor y elige tu TV.",
+  "tv2": "Android: toca el ícono de transmitir del reproductor y elige tu TV.",
+  "tv3": "O descarga el video y reprodúcelo desde una memoria USB.",
+  "download": "Descargar MP4",
+  "share": "Enviar por WhatsApp",
+  "copy": "Copiar enlace",
+  "copied": "¡Copiado!",
+  "reaction": "¡Graba la reacción! Es la mejor parte.",
+  "another": "Enviar a Santa a otro niño",
+  "gift": "Ábranlo juntos en Nochebuena",
+  "report": "¿Algún problema con el video?",
+  "reportPh": "Cuéntanos qué pasa y lo arreglamos.",
+  "reportSend": "Enviar",
+  "reportThanks": "Gracias — lo arreglaremos y te avisaremos por correo.",
+  "keep": "Disponible hasta el 31 de enero. Descárgalo para guardarlo para siempre."
+ },
+ "footer": {
+  "privacy": "Privacidad",
+  "terms": "Términos",
+  "made": "Hecho con cariño en el Polo Norte",
+  "by": "por"
+ },
+ "sample": {
+  "title": "Mira un video completo de ejemplo",
+  "made": "hecho para {name}",
+  "watch": "Ver el ejemplo"
+ },
+ "progress": {
+  "s0": "Pago recibido",
+  "s1": "Santa está calentando la voz",
+  "s2": "Santa está diciendo el nombre de {name}",
+  "s3": "Los duendes están escribiendo {name} en la Lista de Niños Buenos",
+  "s4": "Envolviendo el video con un moño 🎀",
+  "hint": "Tarda de 1 a 3 minutos · también te enviamos el enlace por correo",
+  "done": "¡El video de {name} está listo!",
+  "fun": [
+   "Rodolfo está puliendo la cámara…",
+   "Los duendes traen chocolate caliente…",
+   "Mamá Noel está peinando la barba de Santa…",
+   "Un duende busca la pluma dorada…",
+   "Los renos están haciendo silencio…",
+   "Santa está practicando su mejor sonrisa…",
+   "Se están encendiendo las luces del taller…",
+   "Un duende revisa la lista dos veces…"
+  ]
+ },
+ "share": {
+  "title": "Un mensaje de Santa para {name}",
+  "desc": "Santa grabó un mensaje especial para {name}. ¡Toca para verlo!",
+  "text": "¡Un mensaje de Santa para {name}!",
+  "site": "Santa Claus"
+ }
+}

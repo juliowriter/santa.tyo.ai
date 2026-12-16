@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.next-*/
+out/
+.env
+.env.*
+!.env.example
+storage/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+.DS_Store
+# media is never committed (rebuilt by scripts/assets/build_base.py, kept on disk/Bunny)
+storage/

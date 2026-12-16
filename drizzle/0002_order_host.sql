@@ -1,0 +1,1 @@
+ALTER TABLE `orders` ADD `host` varchar(64);

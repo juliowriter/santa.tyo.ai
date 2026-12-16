@@ -1,0 +1,289 @@
+@import "tailwindcss";
+
+/* ——— North Pole letter: midnight sky, parchment, wax seal, gold foil ——— */
+@theme {
+  --color-night: #0b1426;
+  --color-night-2: #13213d;
+  --color-parchment: #fbf3e2;
+  --color-parchment-2: #f3e6c8;
+  --color-ink: #2a1d14;
+  --color-ink-soft: #6b5843;
+  --color-wax: #b3122e;
+  --color-wax-dark: #8a0d23;
+  --color-gold: #d9a441;
+  --color-gold-soft: #f3d58a;
+  --color-pine: #1f4d3a;
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-body: var(--font-atkinson), system-ui, sans-serif;
+}
+
+html {
+  background: var(--color-night);
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-parchment);
+  min-height: 100dvh;
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(243, 213, 138, 0.12), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgba(179, 18, 46, 0.18), transparent 60%),
+    linear-gradient(180deg, var(--color-night) 0%, var(--color-night-2) 100%);
+  background-attachment: fixed;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+}
+
+/* Snow: two layers of radial-gradient flakes drifting down (no JS, GPU-cheap) */
+.snow,
+.snow::after {
+  position: fixed;
+  inset: -100px 0 0 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(2px 2px at 20px 30px, rgba(255, 255, 255, 0.8), transparent 60%),
+    radial-gradient(1.5px 1.5px at 120px 80px, rgba(255, 255, 255, 0.6), transparent 60%),
+    radial-gradient(2.5px 2.5px at 200px 160px, rgba(255, 255, 255, 0.7), transparent 60%),
+    radial-gradient(1px 1px at 280px 40px, rgba(255, 255, 255, 0.5), transparent 60%),
+    radial-gradient(2px 2px at 330px 220px, rgba(255, 255, 255, 0.6), transparent 60%);
+  background-size: 360px 260px;
+  animation: snow 18s linear infinite;
+  z-index: 0;
+}
+.snow::after {
+  content: "";
+  background-size: 520px 380px;
+  animation-duration: 28s;
+  opacity: 0.6;
+}
+@keyframes snow {
+  to {
+    transform: translateY(260px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .snow,
+  .snow::after {
+    animation: none;
+  }
+}
+
+/* Parchment card with a deckled feel */
+.parchment {
+  color: var(--color-ink);
+  background:
+    radial-gradient(circle at 15% 10%, rgba(255, 255, 255, 0.7), transparent 40%),
+    radial-gradient(circle at 90% 95%, rgba(214, 178, 110, 0.25), transparent 45%),
+    linear-gradient(180deg, var(--color-parchment), var(--color-parchment-2));
+  border-radius: 22px;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.6) inset,
+    0 0 0 1px rgba(122, 86, 38, 0.18),
+    0 24px 60px -20px rgba(0, 0, 0, 0.7);
+}
+
+/* Wax-seal primary button */
+.btn-wax {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 60px;
+  padding: 0 1.6rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: #fff;
+  background: radial-gradient(circle at 30% 25%, #d8304b, var(--color-wax) 45%, var(--color-wax-dark));
+  box-shadow:
+    0 2px 0 rgba(255, 255, 255, 0.25) inset,
+    0 -3px 0 rgba(0, 0, 0, 0.25) inset,
+    0 10px 24px -8px rgba(179, 18, 46, 0.8);
+  transition: transform 0.12s ease, filter 0.2s ease;
+}
+.btn-wax:hover {
+  filter: brightness(1.06);
+}
+.btn-wax:active {
+  transform: translateY(1px) scale(0.99);
+}
+.btn-wax:disabled {
+  filter: grayscale(0.6) brightness(0.8);
+  cursor: not-allowed;
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 52px;
+  padding: 0 1.2rem;
+  border-radius: 999px;
+  font-weight: 700;
+  border: 2px solid rgba(42, 29, 20, 0.18);
+  color: var(--color-ink);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.gold-foil {
+  background: linear-gradient(100deg, #b9852b 0%, #f6dc93 35%, #c99536 55%, #fbe7ad 75%, #b9852b 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: foil 6s ease-in-out infinite;
+}
+@keyframes foil {
+  50% {
+    background-position: 100% 0;
+  }
+}
+
+/* String of lights (step progress) */
+.lights {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+.lights::before {
+  content: "";
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  top: 9px;
+  height: 14px;
+  border-top: 2px solid rgba(243, 213, 138, 0.35);
+  border-radius: 50%;
+}
+.bulb {
+  width: 16px;
+  height: 22px;
+  border-radius: 50% 50% 45% 45%;
+  margin: 0 auto;
+  background: #3b4560;
+  position: relative;
+  top: 8px;
+  transition: background 0.4s, box-shadow 0.4s;
+}
+.bulb.on {
+  box-shadow: 0 0 16px 4px currentColor;
+  background: currentColor;
+  animation: twinkle 2.4s ease-in-out infinite;
+}
+@keyframes twinkle {
+  50% {
+    box-shadow: 0 0 8px 2px currentColor;
+  }
+}
+
+/* Name written in gold (preview moment) */
+.write-in {
+  display: inline-block;
+  clip-path: inset(0 100% 0 0);
+  animation: write 1.4s cubic-bezier(0.6, 0.1, 0.3, 1) forwards;
+}
+@keyframes write {
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+.rise {
+  opacity: 0;
+  transform: translateY(14px);
+  animation: rise 0.6s ease forwards;
+}
+@keyframes rise {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.field {
+  width: 100%;
+  min-height: 58px;
+  padding: 0 1rem;
+  font-size: 1.25rem;
+  border-radius: 14px;
+  color: var(--color-ink);
+  background: #fffdf7;
+  border: 2px solid rgba(122, 86, 38, 0.25);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.field:focus {
+  border-color: var(--color-gold);
+  box-shadow: 0 0 0 4px rgba(217, 164, 65, 0.25);
+}
+
+.chip {
+  min-height: 48px;
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  font-weight: 700;
+  border: 2px solid rgba(122, 86, 38, 0.22);
+  background: #fffdf7;
+  color: var(--color-ink);
+  text-align: left;
+  transition: all 0.15s;
+}
+.chip[aria-pressed="true"] {
+  border-color: var(--color-wax);
+  background: #fde9ec;
+  color: var(--color-wax-dark);
+}
+
+.spinner {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 3px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #fff;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Order progress */
+.progress-fill {
+  background: linear-gradient(90deg, #b9852b, #f3d58a, #d9a441, #f3d58a);
+  background-size: 200% 100%;
+  animation: foil 2.5s linear infinite;
+  transition: width 0.6s ease;
+}
+.check-pop {
+  animation: pop 0.35s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+@keyframes pop {
+  from {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+}
+.fade-line {
+  animation: fadeline 4s ease both;
+}
+@keyframes fadeline {
+  0% {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  12%,
+  85% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+  }
+}

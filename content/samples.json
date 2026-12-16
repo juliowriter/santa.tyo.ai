@@ -1,0 +1,36 @@
+{
+  "840481": {
+    "en": {
+      "name": "Sofia",
+      "file": "samples/white-en-sofia.mp4",
+      "guid": "192a6ca3-1534-458b-8217-29db4748c84d"
+    },
+    "pt": {
+      "name": "Sofia",
+      "file": "samples/white-pt-sofia.mp4",
+      "guid": "3bf00a8a-508f-48f3-b3fc-21663be04460"
+    },
+    "es": {
+      "name": "Mateo",
+      "file": "samples/white-es-mateo.mp4",
+      "guid": "4a3f310c-ae7e-400e-86cf-bd7ba43faaef"
+    }
+  },
+  "840545": {
+    "en": {
+      "name": "Sofia",
+      "file": "samples/white-en-sofia.mp4",
+      "guid": "0e4a9002-7552-418c-910e-b1e6cc01a097"
+    },
+    "pt": {
+      "name": "Sofia",
+      "file": "samples/white-pt-sofia.mp4",
+      "guid": "9dd755a5-e526-4e0c-8147-194fe0f74249"
+    },
+    "es": {
+      "name": "Mateo",
+      "file": "samples/white-es-mateo.mp4",
+      "guid": "b52e1ff5-04d5-4de8-852f-069ac70b2e79"
+    }
+  }
+}
